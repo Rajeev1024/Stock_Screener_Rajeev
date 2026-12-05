@@ -1,0 +1,2 @@
+symbol,company,sector,market_cap_cr,ret_1m,ret_3m,ret_6m,ret_12m,rsi,rel_volume,revenue_growth,ebitda_growth,pat_growth,debt_equity,management_input,sector_input
+EXAMPLE,Example Ltd,Industrials,10000,2,8,15,22,61,1.4,12,18,20,0.4,72,68
